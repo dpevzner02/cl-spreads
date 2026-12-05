@@ -123,6 +123,7 @@
             <button class="tab-btn active" data-tab="SUMMARY" onclick="showTab('SUMMARY', this)">📋 Daily Summary</button>
             <button class="tab-btn" data-tab="CL" onclick="showTab('CL', this)">Crude Oil</button>
             <button class="tab-btn" data-tab="HO" onclick="showTab('HO', this)">Heating Oil</button>
+            <button class="tab-btn" data-tab="RB" onclick="showTab('RB', this)">RBOB Gasoline</button>
             <button class="tab-btn" data-tab="NG" onclick="showTab('NG', this)">Nat Gas</button>
             <button class="tab-btn" data-tab="ZC" onclick="showTab('ZC', this)">Corn</button>
             <button class="tab-btn" data-tab="ZS" onclick="showTab('ZS', this)">Soybeans</button>
@@ -556,11 +557,11 @@
             <thead><tr><th>Implied Volatility</th><th>Current</th><th>1Y %ile</th><th>5Y %ile</th><th>All %ile</th><th>Min / Max / Median</th></tr></thead>
             <tbody>
                 <tr><td>ATM IV — CLH7 (75 DTE)</td><td>40.07</td><td class="percentile-cell" style="background: #18c85a;">4.9</td><td class="percentile-cell" style="background: #18c85a;">4.9</td><td class="percentile-cell" style="background: #18c85a;">4.9</td><td style="color:#555; font-size:0.85em;">38.67 / 53.16 / 46.31</td></tr>
-                <tr><td>CBOE Crude Oil Volatility (OVX)</td><td>41.76</td><td class="percentile-cell" style="background: #2ac853;">8.3</td><td class="percentile-cell" style="background: #ffa600;">58.3</td><td class="percentile-cell" style="background: #ff7e00;">68.5</td><td style="color:#555; font-size:0.85em;">15.61 / 170.55 / 36.22</td></tr>
+                <tr><td>CBOE Crude Oil Volatility (OVX)</td><td>41.45</td><td class="percentile-cell" style="background: #00c864;">0.0</td><td class="percentile-cell" style="background: #ffad00;">56.7</td><td class="percentile-cell" style="background: #ff7f00;">68.1</td><td style="color:#555; font-size:0.85em;">15.61 / 170.55 / 36.22</td></tr>
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-HO" class="tab-content">
@@ -749,7 +750,191 @@
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
+
+        </div>
+        <div id="tab-RB" class="tab-content">
+
+        <h2>RBOB Gasoline Spread Percentile Analysis</h2>
+        <p>As of: <strong>2026-12-04</strong></p>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #33c850;"></div>
+                <span>Low (Cheap)</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ffc800;"></div>
+                <span>Mid</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ff2700;"></div>
+                <span>High (Expensive)</span>
+            </div>
+        </div>
+
+
+        <h3>Calendar Spread Percentiles</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Spread</th>
+                    <th>Current</th>
+                    <th>1Y %ile</th>
+                    <th>5Y %ile</th>
+                    <th>10Y %ile</th>
+                    <th>All %ile</th>
+                    <th>Min / Max / Median</th>
+                    <th>Expiry/Notice</th>
+                    <th>Days</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Jan-Feb27</td>
+                    <td>0.0023</td>
+                    <td class="percentile-cell" style="background: #ff5e00;">76.5</td>
+                    <td class="percentile-cell" style="background: #ff5c00;">77.0</td>
+                    <td class="percentile-cell" style="background: #ff7100;">71.7</td>
+                    <td class="percentile-cell" style="background: #ff8c00;">65.0</td>
+                    <td style="color:#555; font-size:0.85em;">-0.4397 / 0.3100 / -0.0107</td>
+                    <td style="color:#555; font-size:0.9em;">31-Dec-26 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#fd7e14; font-weight:500;">27</td>
+                </tr>
+                <tr>
+                    <td>Feb-Mar27</td>
+                    <td>0.0159</td>
+                    <td class="percentile-cell" style="background: #ff3e00;">84.5</td>
+                    <td class="percentile-cell" style="background: #ff3200;">87.4</td>
+                    <td class="percentile-cell" style="background: #ff3b00;">85.2</td>
+                    <td class="percentile-cell" style="background: #ff5000;">79.8</td>
+                    <td style="color:#555; font-size:0.85em;">-0.3188 / 0.2401 / -0.0100</td>
+                    <td style="color:#555; font-size:0.9em;">29-Jan-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">56</td>
+                </tr>
+                <tr>
+                    <td>Mar-Apr27</td>
+                    <td>0.2108</td>
+                    <td class="percentile-cell" style="background: #ff1400;">94.8</td>
+                    <td class="percentile-cell" style="background: #ff0400;">99.0</td>
+                    <td class="percentile-cell" style="background: #ff0200;">99.5</td>
+                    <td class="percentile-cell" style="background: #ff0200;">99.4</td>
+                    <td style="color:#555; font-size:0.85em;">-0.3305 / 0.2223 / -0.0093</td>
+                    <td style="color:#555; font-size:0.9em;">26-Feb-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">84</td>
+                </tr>
+                <tr>
+                    <td>Apr-May27</td>
+                    <td>-0.0091</td>
+                    <td class="percentile-cell" style="background: #ff7400;">70.9</td>
+                    <td class="percentile-cell" style="background: #ff7c00;">68.9</td>
+                    <td class="percentile-cell" style="background: #ffa600;">58.4</td>
+                    <td class="percentile-cell" style="background: #fbc801;">49.4</td>
+                    <td style="color:#555; font-size:0.85em;">-0.3152 / 0.2238 / -0.0085</td>
+                    <td style="color:#555; font-size:0.9em;">31-Mar-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">117</td>
+                </tr>
+                <tr>
+                    <td>May-Jun27</td>
+                    <td>-0.0296</td>
+                    <td class="percentile-cell" style="background: #e9c808;">45.8</td>
+                    <td class="percentile-cell" style="background: #eec806;">46.7</td>
+                    <td class="percentile-cell" style="background: #9fc825;">31.2</td>
+                    <td class="percentile-cell" style="background: #86c82f;">26.4</td>
+                    <td style="color:#555; font-size:0.85em;">-0.3190 / 0.2189 / -0.0092</td>
+                    <td style="color:#555; font-size:0.9em;">30-Apr-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">147</td>
+                </tr>
+                <tr>
+                    <td>Jun-Jul27</td>
+                    <td>-0.0431</td>
+                    <td class="percentile-cell" style="background: #aec81f;">34.3</td>
+                    <td class="percentile-cell" style="background: #9bc827;">30.5</td>
+                    <td class="percentile-cell" style="background: #63c83c;">19.6</td>
+                    <td class="percentile-cell" style="background: #4fc844;">15.6</td>
+                    <td style="color:#555; font-size:0.85em;">-0.2266 / 0.2201 / -0.0105</td>
+                    <td style="color:#555; font-size:0.9em;">28-May-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">175</td>
+                </tr>
+                <tr>
+                    <td>Jul-Aug27</td>
+                    <td>-0.0481</td>
+                    <td class="percentile-cell" style="background: #ddc80d;">43.4</td>
+                    <td class="percentile-cell" style="background: #8bc82d;">27.3</td>
+                    <td class="percentile-cell" style="background: #58c841;">17.4</td>
+                    <td class="percentile-cell" style="background: #40c84a;">12.7</td>
+                    <td style="color:#555; font-size:0.85em;">-0.2014 / 0.2236 / -0.0110</td>
+                    <td style="color:#555; font-size:0.9em;">30-Jun-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">208</td>
+                </tr>
+                <tr>
+                    <td>Aug-Sep27</td>
+                    <td>-0.0567</td>
+                    <td class="percentile-cell" style="background: #9cc826;">30.7</td>
+                    <td class="percentile-cell" style="background: #54c843;">16.5</td>
+                    <td class="percentile-cell" style="background: #3ec84b;">12.3</td>
+                    <td class="percentile-cell" style="background: #32c850;">9.9</td>
+                    <td style="color:#555; font-size:0.85em;">-0.1869 / 0.2146 / -0.0116</td>
+                    <td style="color:#555; font-size:0.9em;">30-Jul-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">238</td>
+                </tr>
+                <tr>
+                    <td>Sep-Oct27</td>
+                    <td>-0.1828</td>
+                    <td class="percentile-cell" style="background: #04c862;">0.8</td>
+                    <td class="percentile-cell" style="background: #01c863;">0.2</td>
+                    <td class="percentile-cell" style="background: #00c863;">0.1</td>
+                    <td class="percentile-cell" style="background: #00c864;">0.0</td>
+                    <td style="color:#555; font-size:0.85em;">-0.1861 / 0.2171 / -0.0113</td>
+                    <td style="color:#555; font-size:0.9em;">31-Aug-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">270</td>
+                </tr>
+                <tr>
+                    <td>Oct-Nov27</td>
+                    <td>-0.0602</td>
+                    <td class="percentile-cell" style="background: #6bc839;">21.1</td>
+                    <td class="percentile-cell" style="background: #37c84e;">10.9</td>
+                    <td class="percentile-cell" style="background: #30c850;">9.6</td>
+                    <td class="percentile-cell" style="background: #2fc851;">9.4</td>
+                    <td style="color:#555; font-size:0.85em;">-0.2162 / 0.2195 / -0.0112</td>
+                    <td style="color:#555; font-size:0.9em;">30-Sep-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">300</td>
+                </tr>
+                <tr>
+                    <td>Nov-Dec27</td>
+                    <td>-0.0420</td>
+                    <td class="percentile-cell" style="background: #acc820;">33.9</td>
+                    <td class="percentile-cell" style="background: #6fc838;">21.9</td>
+                    <td class="percentile-cell" style="background: #4fc845;">15.5</td>
+                    <td class="percentile-cell" style="background: #41c84a;">12.8</td>
+                    <td style="color:#555; font-size:0.85em;">-0.2184 / 0.2242 / -0.0103</td>
+                    <td style="color:#555; font-size:0.9em;">29-Oct-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">329</td>
+                </tr>
+                <tr>
+                    <td>Dec27-Jan28</td>
+                    <td>-0.0219</td>
+                    <td class="percentile-cell" style="background: #ffa800;">57.8</td>
+                    <td class="percentile-cell" style="background: #f0c805;">47.2</td>
+                    <td class="percentile-cell" style="background: #cdc813;">40.2</td>
+                    <td class="percentile-cell" style="background: #a6c822;">32.7</td>
+                    <td style="color:#555; font-size:0.85em;">-0.1995 / 0.2245 / -0.0100</td>
+                    <td style="color:#555; font-size:0.9em;">30-Nov-27 <span title="Last trade date (expiry)" style="color:#888; font-weight:600;">E</span></td>
+                    <td style="color:#555;">361</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3>Outright Valuation &amp; Implied Volatility</h3>
+        <table>
+            <thead><tr><th>Contract</th><th>Price</th><th>1Y %ile</th><th>5Y %ile</th><th>All %ile</th><th>Min / Max / Median</th></tr></thead>
+            <tbody>
+                <tr><td>Jan27</td><td>2.46</td><td class="percentile-cell" style="background: #84c830;">25.9</td><td class="percentile-cell" style="background: #ffc400;">50.8</td><td class="percentile-cell" style="background: #ff7c00;">68.9</td><td style="color:#555; font-size:0.85em;">0.41 / 4.28 / 2.08</td></tr>
+            </tbody>
+        </table>
+        <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
+
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-NG" class="tab-content">
@@ -1058,7 +1243,7 @@
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-ZC" class="tab-content">
@@ -1209,7 +1394,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-ZS" class="tab-content">
@@ -1440,7 +1625,7 @@
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-ZL" class="tab-content">
@@ -1629,7 +1814,7 @@
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-ZW" class="tab-content">
@@ -1758,7 +1943,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-CT" class="tab-content">
@@ -1978,7 +2163,7 @@
             </tbody>
         </table>
 
-        <p class="meta">Generated: 2026-12-05 01:30</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-KC" class="tab-content">
@@ -2162,7 +2347,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:31</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-SB" class="tab-content">
@@ -2355,7 +2540,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:31</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-ALI" class="tab-content">
@@ -2616,7 +2801,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:31</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-LE" class="tab-content">
@@ -2776,7 +2961,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:31</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
         <div id="tab-HE" class="tab-content">
@@ -2905,7 +3090,7 @@
         </table>
         <p style="color:#888; font-size:0.9em;">Implied volatility: N/A — no options data available for this commodity yet.</p>
 
-        <p class="meta">Generated: 2026-12-05 01:31</p>
+        <p class="meta">Generated: 2026-12-05 21:57</p>
 
         </div>
 
